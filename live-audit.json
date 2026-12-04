@@ -1,10 +1,8 @@
 {
-  "checkedAt": "2026-12-04T08:42:04.568042+00:00",
+  "checkedAt": "2026-12-04T19:14:42.465551+00:00",
   "url": "https://timo893131.github.io/stock-analysis/",
   "errors": [],
-  "warnings": [
-    "AI 解讀可用 4/6 檔（選用功能）"
-  ],
+  "warnings": [],
   "assets": {
     "index.html": "ok",
     "style.css": "ok",
@@ -198,7 +196,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:29.892871+00:00",
+      "fetchedAt": "2026-12-04T19:11:58.637666+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -214,7 +212,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:33.061976+00:00",
+      "fetchedAt": "2026-12-04T19:12:00.737668+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -230,7 +228,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:35.846194+00:00",
+      "fetchedAt": "2026-12-04T19:12:02.792026+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -246,7 +244,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:38.659311+00:00",
+      "fetchedAt": "2026-12-04T19:12:04.884210+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -262,7 +260,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-04T08:39:38.659543+00:00",
+      "fetchedAt": "2026-12-04T19:12:04.884497+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -271,7 +269,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-04T08:39:38.659562+00:00",
+      "fetchedAt": "2026-12-04T19:12:04.884515+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -280,7 +278,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:42.337756+00:00",
+      "fetchedAt": "2026-12-04T19:12:06.952761+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -296,7 +294,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:45.107081+00:00",
+      "fetchedAt": "2026-12-04T19:12:09.042588+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -312,7 +310,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:47.992330+00:00",
+      "fetchedAt": "2026-12-04T19:12:11.092906+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -328,7 +326,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:50.882664+00:00",
+      "fetchedAt": "2026-12-04T19:12:13.080208+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -344,7 +342,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:53.735080+00:00",
+      "fetchedAt": "2026-12-04T19:12:15.086443+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -360,7 +358,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:56.543130+00:00",
+      "fetchedAt": "2026-12-04T19:12:17.523080+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -376,7 +374,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:39:59.142966+00:00",
+      "fetchedAt": "2026-12-04T19:12:19.395171+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -392,7 +390,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:40:01.873104+00:00",
+      "fetchedAt": "2026-12-04T19:12:21.467735+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -408,7 +406,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-04T08:40:01.873335+00:00",
+      "fetchedAt": "2026-12-04T19:12:21.467973+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -417,7 +415,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-04T08:40:01.873352+00:00",
+      "fetchedAt": "2026-12-04T19:12:21.467987+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -426,7 +424,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-04T08:40:01.873361+00:00",
+      "fetchedAt": "2026-12-04T19:12:21.467995+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -435,7 +433,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-04T08:40:01.873371+00:00",
+      "fetchedAt": "2026-12-04T19:12:21.468002+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -444,7 +442,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:40:04.991225+00:00",
+      "fetchedAt": "2026-12-04T19:12:23.521053+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -460,7 +458,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-04T08:40:08.183480+00:00",
+      "fetchedAt": "2026-12-04T19:12:25.553568+00:00",
       "periods": {
         "revenue_yoy": "2026-10",
         "gross_margin": "2026-09-30",
@@ -510,14 +508,14 @@
         "status": "ready",
         "count": 1342,
         "tradeDate": "2026-12-03",
-        "fetchedAt": "2026-12-04T08:38:57.741826+00:00",
+        "fetchedAt": "2026-12-04T19:11:36.019033+00:00",
         "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
       },
       "tpex": {
         "status": "ready",
         "count": 1016,
         "tradeDate": "2026-12-04",
-        "fetchedAt": "2026-12-04T08:38:57.741826+00:00",
+        "fetchedAt": "2026-12-04T19:11:36.019033+00:00",
         "url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
       }
     }
@@ -651,46 +649,46 @@
   "ai": [
     {
       "symbol": "2330.TW",
-      "status": "unavailable",
-      "reason": "http_503",
-      "model": null,
-      "generatedAt": null,
+      "status": "ready",
+      "reason": "股價尚在60日均線之下，且缺少估值與適合度資料，暫不符合積極考慮條件。",
+      "model": "gemini-2.5-flash",
+      "generatedAt": "2026-12-04T19:12:37.644230+00:00",
       "matchesQuote": true,
-      "hasText": false
+      "hasText": true
     },
     {
       "symbol": "2317.TW",
-      "status": "unavailable",
-      "reason": "http_503",
-      "model": null,
-      "generatedAt": null,
+      "status": "ready",
+      "reason": "股價低於月線與季線且營業現金流方向為負，暫不宜進場。",
+      "model": "gemini-2.5-flash",
+      "generatedAt": "2026-12-04T19:12:52.402514+00:00",
       "matchesQuote": true,
-      "hasText": false
+      "hasText": true
     },
     {
       "symbol": "2454.TW",
       "status": "ready",
-      "reason": "股價仍低於60日均線，且欠缺估值與適合度資料，目前宜先觀察等待。",
+      "reason": "股價仍在60日均線下方，且缺乏完整估值與適合度資料，建議先持觀望態度不宜躁進。",
       "model": "gemini-2.5-flash",
-      "generatedAt": "2026-12-04T08:40:38.091026+00:00",
+      "generatedAt": "2026-12-04T19:13:12.061666+00:00",
       "matchesQuote": true,
       "hasText": true
     },
     {
       "symbol": "2308.TW",
       "status": "ready",
-      "reason": "股價位於60日均線之下且缺乏估值與適合度資料，故暫不進行小額分批。",
+      "reason": "股價低於60日均線且缺乏估值與適合度資料，應持續觀望等待更多條件符合。",
       "model": "gemini-2.5-flash",
-      "generatedAt": "2026-12-04T08:40:55.782514+00:00",
+      "generatedAt": "2026-12-04T19:13:26.751705+00:00",
       "matchesQuote": true,
       "hasText": true
     },
     {
       "symbol": "2881.TW",
       "status": "ready",
-      "reason": "股價低於均線且缺乏估值與適合度資料，須等待更多指標。",
+      "reason": "股價低於均線且缺乏估值與適合度資料，需待指標改善後再評估。",
       "model": "gemini-2.5-flash",
-      "generatedAt": "2026-12-04T08:41:11.566681+00:00",
+      "generatedAt": "2026-12-04T19:13:45.000512+00:00",
       "matchesQuote": true,
       "hasText": true
     },
@@ -704,13 +702,13 @@
       "hasText": true
     }
   ],
-  "aiReadyCount": 4,
+  "aiReadyCount": 6,
   "latestDeployment": {
-    "id": 47299340763,
+    "id": 47405630766,
     "head_sha": "c857aad6f0ff47aa9db2a6919019b00847c54dfe",
     "status": "completed",
     "conclusion": "success",
-    "html_url": "https://github.com/timo893131/stock-analysis/actions/runs/47299340763",
+    "html_url": "https://github.com/timo893131/stock-analysis/actions/runs/47405630766",
     "jobs": [
       {
         "name": "build",
@@ -889,7 +887,7 @@
   "catalog": {
     "status": "ready",
     "count": 2612,
-    "updatedAt": "2026-12-04T08:39:12.997459+00:00"
+    "updatedAt": "2026-12-04T19:11:46.590640+00:00"
   },
   "publicAPI": {
     "httpStatus": 200,
@@ -916,5 +914,5 @@
     "verified": true,
     "financialCoverage": 3
   },
-  "status": "warning"
+  "status": "passed"
 }
