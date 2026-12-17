@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T19:59:22.825320+00:00",
+  "checkedAt": "2026-12-17T16:43:07.835100+00:00",
   "url": "https://timo893131.github.io/stock-analysis/",
   "errors": [],
   "warnings": [
@@ -706,11 +706,11 @@
   ],
   "aiReadyCount": 5,
   "latestDeployment": {
-    "id": 49890559698,
+    "id": 50103579037,
     "head_sha": "c857aad6f0ff47aa9db2a6919019b00847c54dfe",
     "status": "completed",
     "conclusion": "success",
-    "html_url": "https://github.com/timo893131/stock-analysis/actions/runs/49890559698",
+    "html_url": "https://github.com/timo893131/stock-analysis/actions/runs/50103579037",
     "jobs": [
       {
         "name": "build",
@@ -911,7 +911,7 @@
   "publicStock": {
     "httpStatus": 200,
     "symbol": "2603.TW",
-    "tradeDate": "2026-12-16",
+    "tradeDate": "2026-12-17",
     "historyCount": 130,
     "verified": true,
     "financialCoverage": 3
