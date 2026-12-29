@@ -1,10 +1,8 @@
 {
-  "checkedAt": "2026-12-28T20:54:18.133743+00:00",
+  "checkedAt": "2026-12-29T18:09:15.142047+00:00",
   "url": "https://timo893131.github.io/stock-analysis/",
   "errors": [],
-  "warnings": [
-    "AI 解讀可用 5/6 檔（選用功能）"
-  ],
+  "warnings": [],
   "assets": {
     "index.html": "ok",
     "style.css": "ok",
@@ -34,7 +32,7 @@
     {
       "symbol": "2330.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -42,7 +40,7 @@
     {
       "symbol": "2317.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -50,7 +48,7 @@
     {
       "symbol": "2454.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -58,7 +56,7 @@
     {
       "symbol": "2308.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -66,7 +64,7 @@
     {
       "symbol": "2881.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -74,7 +72,7 @@
     {
       "symbol": "0050.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -82,7 +80,7 @@
     {
       "symbol": "2303.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -90,7 +88,7 @@
     {
       "symbol": "3711.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -98,7 +96,7 @@
     {
       "symbol": "2382.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -106,7 +104,7 @@
     {
       "symbol": "3231.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -114,7 +112,7 @@
     {
       "symbol": "2357.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -122,7 +120,7 @@
     {
       "symbol": "2379.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -130,7 +128,7 @@
     {
       "symbol": "3034.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -138,7 +136,7 @@
     {
       "symbol": "2345.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -146,7 +144,7 @@
     {
       "symbol": "2882.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -154,7 +152,7 @@
     {
       "symbol": "2891.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -162,7 +160,7 @@
     {
       "symbol": "0056.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -170,7 +168,7 @@
     {
       "symbol": "00878.TW",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -178,7 +176,7 @@
     {
       "symbol": "6488.TWO",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -186,7 +184,7 @@
     {
       "symbol": "8069.TWO",
       "demo": false,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "historyRows": 130,
       "source": "FinMind · 日收盤",
       "syncError": null
@@ -198,7 +196,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:51:54.124832+00:00",
+      "fetchedAt": "2026-12-29T18:06:53.909871+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -214,7 +212,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:51:58.189777+00:00",
+      "fetchedAt": "2026-12-29T18:06:55.987148+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -230,7 +228,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:00.963006+00:00",
+      "fetchedAt": "2026-12-29T18:06:58.088562+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -246,7 +244,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:03.303676+00:00",
+      "fetchedAt": "2026-12-29T18:07:00.221311+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -262,7 +260,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-28T20:52:03.303927+00:00",
+      "fetchedAt": "2026-12-29T18:07:00.221494+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -271,7 +269,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-28T20:52:03.303950+00:00",
+      "fetchedAt": "2026-12-29T18:07:00.221508+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -280,7 +278,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:05.687176+00:00",
+      "fetchedAt": "2026-12-29T18:07:02.511312+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -296,7 +294,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:08.084581+00:00",
+      "fetchedAt": "2026-12-29T18:07:04.661058+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -312,7 +310,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:10.425441+00:00",
+      "fetchedAt": "2026-12-29T18:07:06.730396+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -328,7 +326,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:12.786808+00:00",
+      "fetchedAt": "2026-12-29T18:07:08.851555+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -344,7 +342,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:15.079313+00:00",
+      "fetchedAt": "2026-12-29T18:07:10.904413+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -360,7 +358,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:17.405727+00:00",
+      "fetchedAt": "2026-12-29T18:07:13.195427+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -376,7 +374,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:19.759954+00:00",
+      "fetchedAt": "2026-12-29T18:07:15.179780+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -392,7 +390,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:22.125880+00:00",
+      "fetchedAt": "2026-12-29T18:07:17.311867+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -408,7 +406,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-28T20:52:22.126159+00:00",
+      "fetchedAt": "2026-12-29T18:07:17.312067+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -417,7 +415,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-28T20:52:22.126182+00:00",
+      "fetchedAt": "2026-12-29T18:07:17.312080+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -426,7 +424,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-28T20:52:22.126194+00:00",
+      "fetchedAt": "2026-12-29T18:07:17.312087+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -435,7 +433,7 @@
       "status": "not_applicable",
       "coverage": 0,
       "total": null,
-      "fetchedAt": "2026-12-28T20:52:22.126205+00:00",
+      "fetchedAt": "2026-12-29T18:07:17.312093+00:00",
       "periods": {},
       "datasetErrors": {}
     },
@@ -444,7 +442,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:24.441693+00:00",
+      "fetchedAt": "2026-12-29T18:07:19.657936+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -460,7 +458,7 @@
       "status": "ready",
       "coverage": 6,
       "total": 6,
-      "fetchedAt": "2026-12-28T20:52:26.764756+00:00",
+      "fetchedAt": "2026-12-29T18:07:21.821230+00:00",
       "periods": {
         "revenue_yoy": "2026-11",
         "gross_margin": "2026-09-30",
@@ -503,21 +501,21 @@
   },
   "fullMarket": {
     "status": "ready",
-    "count": 2372,
-    "turnoverCount": 2351,
+    "count": 2375,
+    "turnoverCount": 2354,
     "markets": {
       "twse": {
         "status": "ready",
         "count": 1353,
-        "tradeDate": "2026-12-24",
-        "fetchedAt": "2026-12-28T20:51:18.219474+00:00",
+        "tradeDate": "2026-12-28",
+        "fetchedAt": "2026-12-29T18:06:36.929191+00:00",
         "url": "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
       },
       "tpex": {
         "status": "ready",
-        "count": 1019,
-        "tradeDate": "2026-12-28",
-        "fetchedAt": "2026-12-28T20:51:18.219474+00:00",
+        "count": 1022,
+        "tradeDate": "2026-12-29",
+        "fetchedAt": "2026-12-29T18:06:36.929191+00:00",
         "url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
       }
     }
@@ -525,27 +523,27 @@
   "marketScreen": {
     "scope": "官方全市場日收盤快照的價量初選。不是全市場歷史／財報逐檔分析，也不是買入推薦；單日漲跌不能推出中長期走向。漲跌家數含 ETF，不是大盤指數。來源不完整時只代表列出的有效範圍。",
     "coverage": {
-      "total": 2372,
-      "valid": 988,
+      "total": 2375,
+      "valid": 992,
       "sourceComplete": false,
-      "tradeDate": "2026-12-28",
+      "tradeDate": "2026-12-29",
       "markets": {
         "twse": 0,
-        "tpex": 988
+        "tpex": 992
       },
       "counts": {
-        "stock": 872,
-        "etf": 116
+        "stock": 875,
+        "etf": 117
       },
       "excluded": {
         "行情日期不同": 1353,
-        "缺少有效收盤價量": 31
+        "缺少有效收盤價量": 30
       }
     },
     "breadth": {
-      "up": 304,
-      "down": 589,
-      "flat": 95
+      "up": 644,
+      "down": 276,
+      "flat": 72
     },
     "rules": {
       "minVolume": 1000000,
@@ -554,163 +552,163 @@
       "maxChange": 3
     },
     "candidateCounts": {
-      "stock": 37,
-      "etf": 17
+      "stock": 32,
+      "etf": 22
     },
     "shortlist": [
       {
-        "symbol": "8299.TWO",
-        "name": "群聯",
+        "symbol": "3680.TWO",
+        "name": "家登",
         "market": "上櫃",
         "kind": "stock",
-        "price": 1650,
-        "change": 2.484472049689441,
-        "volume": 3796612,
-        "turnover": 6193459195,
-        "tradeDate": "2026-12-28"
+        "price": 416,
+        "change": -0.4784688995215311,
+        "volume": 5969296,
+        "turnover": 2565349868,
+        "tradeDate": "2026-12-29"
       },
       {
-        "symbol": "6488.TWO",
-        "name": "環球晶",
+        "symbol": "3491.TWO",
+        "name": "昇達科",
         "market": "上櫃",
         "kind": "stock",
-        "price": 532,
-        "change": 1.5267175572519083,
-        "volume": 9066255,
-        "turnover": 4917431563,
-        "tradeDate": "2026-12-28"
+        "price": 1490,
+        "change": -0.9966777408637874,
+        "volume": 1608234,
+        "turnover": 2429485305,
+        "tradeDate": "2026-12-29"
       },
       {
-        "symbol": "3081.TWO",
-        "name": "聯亞",
+        "symbol": "6199.TWO",
+        "name": "天品",
         "market": "上櫃",
         "kind": "stock",
-        "price": 1320,
-        "change": 2.7237354085603114,
-        "volume": 3668316,
-        "turnover": 4681381170,
-        "tradeDate": "2026-12-28"
+        "price": 191,
+        "change": 0.26246719160104987,
+        "volume": 9692823,
+        "turnover": 1859505642,
+        "tradeDate": "2026-12-29"
       },
       {
-        "symbol": "6223.TWO",
-        "name": "旺矽",
+        "symbol": "3441.TWO",
+        "name": "聯一光",
         "market": "上櫃",
         "kind": "stock",
-        "price": 2950,
-        "change": -0.1692047377326565,
-        "volume": 1124643,
-        "turnover": 3299647490,
-        "tradeDate": "2026-12-28"
+        "price": 136.5,
+        "change": 0,
+        "volume": 9480552,
+        "turnover": 1300654274,
+        "tradeDate": "2026-12-29"
       },
       {
         "symbol": "00764B.TWO",
         "name": "群益25年美債",
         "market": "上櫃",
         "kind": "etf",
-        "price": 27.18,
-        "change": -0.14695077149155034,
-        "volume": 20061823,
-        "turnover": 545276202,
-        "tradeDate": "2026-12-28"
+        "price": 27.01,
+        "change": -0.6254598969830758,
+        "volume": 22270515,
+        "turnover": 601766354,
+        "tradeDate": "2026-12-29"
       },
       {
         "symbol": "00937B.TWO",
         "name": "群益ESG投等債20+",
         "market": "上櫃",
         "kind": "etf",
-        "price": 14.27,
-        "change": 0,
-        "volume": 15718796,
-        "turnover": 224355907,
-        "tradeDate": "2026-12-28"
+        "price": 14.19,
+        "change": -0.5606166783461809,
+        "volume": 40711390,
+        "turnover": 578678721,
+        "tradeDate": "2026-12-29"
       },
       {
         "symbol": "00679B.TWO",
         "name": "元大美債20年",
         "market": "上櫃",
         "kind": "etf",
-        "price": 26.25,
-        "change": -0.15214910612400154,
-        "volume": 7458765,
-        "turnover": 196071010,
-        "tradeDate": "2026-12-28"
+        "price": 26.08,
+        "change": -0.6476190476190476,
+        "volume": 10255189,
+        "turnover": 268090823,
+        "tradeDate": "2026-12-29"
       },
       {
         "symbol": "00687B.TWO",
         "name": "國泰20年美債",
         "market": "上櫃",
         "kind": "etf",
-        "price": 27.23,
-        "change": -0.14668133480014667,
-        "volume": 5249893,
-        "turnover": 143182876,
-        "tradeDate": "2026-12-28"
+        "price": 27.06,
+        "change": -0.6243114212265883,
+        "volume": 8828367,
+        "turnover": 239385919,
+        "tradeDate": "2026-12-29"
       }
     ]
   },
   "ai": [
     {
       "symbol": "2330.TW",
-      "status": "unavailable",
-      "reason": "http_503",
-      "model": null,
-      "generatedAt": null,
+      "status": "ready",
+      "reason": "股價仍在60日均線之下，且缺乏估值與適合度資料，暫不進行研究配置。",
+      "model": "gemini-2.5-flash",
+      "generatedAt": "2026-12-29T18:07:24.693761+00:00",
       "matchesQuote": true,
-      "hasText": false
+      "hasText": true
     },
     {
       "symbol": "2317.TW",
       "status": "ready",
-      "reason": "營業現金流方向為負且股價位於60日均線下方，暫不符合積極買入條件，應持續觀望。",
+      "reason": "營業現金流方向為負且缺乏完整估值與適合度資料，暫不符合買入條件。",
       "model": "gemini-2.5-flash",
-      "generatedAt": "2026-12-28T20:52:48.473271+00:00",
+      "generatedAt": "2026-12-29T18:07:39.198401+00:00",
       "matchesQuote": true,
       "hasText": true
     },
     {
       "symbol": "2454.TW",
       "status": "ready",
-      "reason": "股價低於短中期均線且趨勢偏弱，技術面與均線條件未符合買入標準，故先觀望。",
+      "reason": "股價低於主要均線且無估值與適合度資料，暫不宜買入。",
       "model": "gemini-2.5-flash",
-      "generatedAt": "2026-12-28T20:53:03.125499+00:00",
+      "generatedAt": "2026-12-29T18:07:56.874994+00:00",
       "matchesQuote": true,
       "hasText": true
     },
     {
       "symbol": "2308.TW",
       "status": "ready",
-      "reason": "股價低於均線且缺乏完整估值與適合度資料，暫不宜買入。",
+      "reason": "營收成長且本業現金流方向為正，短期均線之上，具備研究價值。",
       "model": "gemini-2.5-flash",
-      "generatedAt": "2026-12-28T20:53:17.550424+00:00",
+      "generatedAt": "2026-12-29T18:08:16.246987+00:00",
       "matchesQuote": true,
       "hasText": true
     },
     {
       "symbol": "2881.TW",
       "status": "ready",
-      "reason": "股價低於均線且缺乏關鍵金融指標與估值資料，暫不宜躁進。",
+      "reason": "股價位於中長期均線下方且缺乏金融專屬評估數據與估值資料，應先觀望。",
       "model": "gemini-2.5-flash",
-      "generatedAt": "2026-12-28T20:53:31.754570+00:00",
+      "generatedAt": "2026-12-29T18:08:33.555613+00:00",
       "matchesQuote": true,
       "hasText": true
     },
     {
       "symbol": "0050.TW",
       "status": "ready",
-      "reason": "價格低於均線且缺乏估值與適合度資料，暫不符合小額分批條件。",
+      "reason": "股價低於20日與60日均線且趨勢偏弱，未達買入條件，應等待進一步觀察。",
       "model": "gemini-2.5-flash",
-      "generatedAt": "2026-12-28T20:53:46.167849+00:00",
+      "generatedAt": "2026-12-29T18:08:47.625854+00:00",
       "matchesQuote": true,
       "hasText": true
     }
   ],
-  "aiReadyCount": 5,
+  "aiReadyCount": 6,
   "latestDeployment": {
-    "id": 52383031390,
+    "id": 52581904705,
     "head_sha": "c857aad6f0ff47aa9db2a6919019b00847c54dfe",
     "status": "completed",
     "conclusion": "success",
-    "html_url": "https://github.com/timo893131/stock-analysis/actions/runs/52383031390",
+    "html_url": "https://github.com/timo893131/stock-analysis/actions/runs/52581904705",
     "jobs": [
       {
         "name": "build",
@@ -888,8 +886,8 @@
   },
   "catalog": {
     "status": "ready",
-    "count": 2627,
-    "updatedAt": "2026-12-28T20:51:39.480500+00:00"
+    "count": 2630,
+    "updatedAt": "2026-12-29T18:06:41.281928+00:00"
   },
   "publicAPI": {
     "httpStatus": 200,
@@ -897,24 +895,24 @@
     "ready": true,
     "mode": "generated",
     "fallbackReason": null,
-    "count": 988,
+    "count": 992,
     "scopeVersion": 3,
-    "total": 2372,
+    "total": 2375,
     "sourceComplete": false,
     "candidateCounts": {
-      "stock": 37,
-      "etf": 17
+      "stock": 32,
+      "etf": 22
     },
     "shortlistLength": 8,
-    "generatedAt": "2026-12-28T20:54:08.428Z"
+    "generatedAt": "2026-12-29T18:09:05.655Z"
   },
   "publicStock": {
     "httpStatus": 200,
     "symbol": "2603.TW",
-    "tradeDate": "2026-12-28",
+    "tradeDate": "2026-12-29",
     "historyCount": 130,
     "verified": true,
-    "financialCoverage": 2
+    "financialCoverage": 3
   },
-  "status": "warning"
+  "status": "passed"
 }
